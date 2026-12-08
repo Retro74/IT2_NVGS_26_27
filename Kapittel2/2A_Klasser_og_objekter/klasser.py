@@ -17,7 +17,6 @@ class Planet:
             self.radius = radius
         self.antallRinger = antallRinger
         self.antallMaaner= antallMaaner
-        self. __hav = "Ja"
 
     def planetdiameter(self) -> float:
         return 2* self.radius
@@ -34,7 +33,6 @@ class Planet:
 mars = Planet("Mars", 227.9, 3389.5)
 jupiter = Planet("Jupiter", 778.5, 69911, antallRinger=4, antallMaaner=115)
 jorda = Planet("Jorda", 149, 116000, antallMaaner=1)
-jorda.hav = "Ja"
 
 print(str(jorda))
 
