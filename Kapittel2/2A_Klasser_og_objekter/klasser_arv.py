@@ -31,6 +31,8 @@ class Ansatt(Person):
         self.ansattnr = ansattnr
 
 ole = Elev("ole", 2013, 123456, "9A")
+
+print(ole.personnummer)
 vidar= Ansatt("vidar", 1999, 1099909, 10101)
 #print(ole.personnummer)
 print(vidar)

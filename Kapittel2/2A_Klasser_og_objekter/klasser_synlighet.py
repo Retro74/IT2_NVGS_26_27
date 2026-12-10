@@ -19,7 +19,7 @@ class Person:
         return self.__personnummer
     
 ole= Person("Ole", 2010, 1234556789)
-#ole._fodselsaar = 1999
-#ole._Person__personnummer = 56387
+#ole._fodselsaar = 1999             # Fy!
+#ole._Person__personnummer = 56387  # Fy, fy!!
 ole.endrepersonnummer(12344321)
 print(ole.personnummer)       

@@ -17,6 +17,6 @@ roger = Laerer("Roger", "IT-2")
 marit = Laerer("Marit", "Norsk")
 
 marit.gi_karakter(ole, 3)
-roger.gi_karakter(ole,5)
+roger.gi_karakter(ole, 5)
 
 print(ole.fag_karakter)
